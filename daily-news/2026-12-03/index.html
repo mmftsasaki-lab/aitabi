@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIの実装が広がる朝。検索、買い物、開発支援まで</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月3日</p>
+    <h1>AIの実装が広がる朝。検索、買い物、開発支援まで</h1>
+    <p class="intro">きょうは、AIの使いどころがぐっと広がる話題を中心に、気軽に話しやすいニュースをまとめました。検索や買い物、開発支援、ロボットやデバイスまで、暮らしや仕事に近いところの動きが目立ちます。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開</h2>
+        <p>AWSが、AIエージェントの動きを企業ルールに沿わせる新サービスをプレビュー公開しました。数理論理を使ってルールの有効性を検証し、違反しそうなツール呼び出しを実行時に止める仕組みです。</p>
+        <p class="starter">AIに仕事を任せるほど、こういう“安全装置”の重要性が増してきそうですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003614/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に</h2>
+        <p>Googleが、Search ConsoleでAIモードやAI Overviews経由のクリック数とCTRを確認できるようにしました。検索結果の見え方が変わる中で、サイト運営側が流入の変化を把握しやすくなります。</p>
+        <p class="starter">検索の“見られ方”が変わると、サイト運営の見方も変わりそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003635/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>ZOZOTOWN、商品選びをAIに相談 サイズや素材、商品比較も</h2>
+        <p>ZOZOTOWNで、生成AIに商品選びを相談できる機能が始まりました。サイズや素材の質問、レビュー要約、類似商品の検索まで会話形式で頼めるので、買い物前の迷いを減らしやすそうです。</p>
+        <p class="starter">ネット通販で“店員さんに聞く感覚”が近づいてきましたね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161255.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定</h2>
+        <p>Sakana AIが公式のAIチャットアプリをApp StoreとGoogle Playで公開しました。Web版と同じ機能を備え、8カ国・地域で利用できます。</p>
+        <p class="starter">日本発のAIチャットをスマホで使えるのは、試しやすくていいですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003655/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>生成AI深掘り</span><span>Impress Watch</span></div>
+        <h2>クアルコム、日本にロボット開発拠点 フィジカルAIの社会実装へ</h2>
+        <p>クアルコムが、日本にロボティクス開発拠点を2027年初頭までに開設すると発表しました。AIと半導体の技術を組み合わせ、フィジカルAIやロボティクスの開発と社会実装を進める狙いです。</p>
+        <p class="starter">ロボットとAIの話が、研究だけでなく実装の話になってきています。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161216.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>ローソン、店内調理ロボで出来たてラーメン 399円から</h2>
+        <p>ローソンが、調理ロボットを使って店内で作るラーメンの提供を始めます。東京・神奈川の3店舗で順次販売され、手頃な価格で“出来たて”を楽しめるのが特徴です。</p>
+        <p class="starter">コンビニで温かい麺が食べられると、ちょっとした外食気分が出ますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161265.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動 第1弾はトレカの価値を調べるツールなど</h2>
+        <p>メルカリが、AIを使って開発した新サービスを先行公開する取り組みを始めました。第1弾として、トレカの価値確認や商品提案のβ版を公開しています。</p>
+        <p class="starter">フリマアプリで、相場確認をAIに手伝ってもらえるのは実用的ですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/02/2000003654/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>穏やか</span><span>NHKニュース</span></div>
+        <h2>北日本と東日本中心 9日も大気の状態が非常に不安定の見込み</h2>
+        <p>8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見込みで、低い土地の浸水や急な川の増水などに十分注意が必要です。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>便利</span><span>PC Watch</span></div>
+        <h2>約990gの14型「Acer Swift Lite 14」、9万9,800円から</h2>
+        <p>日本エイサーが、約990gの軽量14型ノートPCを発売しました。持ち運びやすさを重視したモデルで、価格も比較的手に取りやすい設定です。</p>
+        <p class="starter">軽いノートPCは、通勤や持ち歩き用に気になりますね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2161277.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>福岡・天神駅直結の再開発始動 パルコ後継商業・ライブハウス・ホテル</h2>
+        <p>福岡・天神駅直結エリアで再開発組合が設立されました。商業施設に加えてライブハウスやミュージアム、ホテルなども整備される計画です。</p>
+        <p class="starter">駅前にいろいろ集まると、街歩きの楽しみが増えそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161162.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>「しまむら」がロゴを刷新 「ファッションセンター」なくなる</h2>
+        <p>しまむらが事業ロゴを新しくし、「ファッションセンター」の表記を外しました。おなじみの名前の印象が少し変わり、ブランドの見せ方を更新する動きです。</p>
+        <p class="starter">長く親しまれたロゴが変わると、ちょっとした話題になりますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161201.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>発売150日で1億本 「ギルティ炭酸 NOPE」はなぜ健康志向の時代にヒットしたのか</h2>
+        <p>サントリーの飲料「ギルティ炭酸 NOPE」が、発売150日で出荷1億本を突破しました。新商品の中でもかなり速いペースで広がっていて、認知率も高まっています。</p>
+        <p class="starter">飲み物のヒット商品って、名前やコンセプトの強さが出ますよね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/topic/2158985.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>季節</span><span>家電 Watch</span></div>
+        <h2>コーヒーの楽しみが広がる! デカフェがおいしいコーヒーメーカー4選</h2>
+        <p>デカフェをおいしく楽しめるコーヒーメーカーを紹介する記事です。カフェインを控えたい人でも、コーヒーの時間を楽しみやすい選択肢がまとまっています。</p>
+        <p class="starter">夜でも気にせず飲めるコーヒーがあると、ほっとしますね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column/hottopics/2159493.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>ミズノ、WAVE PROPHECY MOCのスエードブラウンがリバイバル</h2>
+        <p>ミズノが、モカシン調のスニーカー「WAVE PROPHECY MOC」のスエードブラウンを再販します。クラシックな見た目とスポーツブランドらしいソールの組み合わせが特徴です。</p>
+        <p class="starter">定番の復刻は、色や素材で雰囲気が変わるのが面白いですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2160808.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
