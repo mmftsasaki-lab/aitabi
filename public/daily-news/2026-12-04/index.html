@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の話題 14本</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月4日</p>
+    <h1>朝の話題 14本</h1>
+    <p class="intro">AIの新機能やロボット、暮らしに役立つ家電まで、軽めに話しやすいニュースを中心にまとめました。今日は生成AIの実装や研究寄りの話題も少し入れています。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す</h2>
+        <p>動画生成AI「Kling 4.0」は、プロンプトを入れるだけでなく、AIアシスタントと相談しながら映像の細部を詰められるのが特徴です。カット割りやアングル、日本語のリップシンクまで試し、動画制作の進め方そのものが変わる可能性が見えてきました。</p>
+        <p class="starter">動画を作るとき、指示を一発で出すより“壁打ち”しながら詰めるほうが合いそうですか？</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003704/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新</h2>
+        <p>OpenAIは、ChatGPTの常駐型AIエージェント「dots」をPlusユーザーにも広げると発表しました。会話していない間も作業を続けられ、進行状況を見られる画面や1Password連携も追加されています。</p>
+        <p class="starter">“話していない間も動くAI”が身近になると、まず何を任せたくなりますか？</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003674/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも</h2>
+        <p>Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と、70以上の言語に対応する音声翻訳モデルを発表しました。応答開始までの時間を0.39秒に短縮し、映像を見て自発的に話しかける機能も加えています。</p>
+        <p class="starter">通訳や会話の壁がさらに下がると、旅行や仕事の場面で使い方が広がりそうですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003657/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査</h2>
+        <p>生成AIを仕事に使う人たちが、浮いた時間をどう使っているのかを調べた研究報告です。時短になる一方で、新しいツールの検証や使い分けで、かえって負担が増える場面もあるとしています。</p>
+        <p class="starter">AIで空いた時間、結局どこに消えているのか気になりますよね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/03/2000003592/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>LINEカレンダー、スマホ内の写真からAIが予定を自動検出</h2>
+        <p>LINEヤフーは、LINEカレンダーに写真やスクリーンショットから予定候補を自動抽出する新機能を追加します。入力の手間を減らし、予定の登録忘れを防ぎやすくする狙いです。</p>
+        <p class="starter">写真から予定を拾ってくれるなら、うっかり忘れ対策にかなり便利そうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161681.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>KDDI、ドローンを衛星直接通信に対応 携帯圏外で遠隔運航</h2>
+        <p>KDDIとKDDIスマートドローンは、ドローン向け通信サービスを衛星直接通信に対応させると発表しました。携帯圏外でも遠隔運航できるようにし、2027年春から先行提供を始める計画です。</p>
+        <p class="starter">圏外でも飛ばせるようになると、ドローンの使い道がぐっと広がりそうですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161607.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>三菱地所、ヒューマノイドで荷役の省人化へ 台車押しなど実証</h2>
+        <p>三菱地所とTMIPは、ヒューマノイドロボットを使った荷役作業の初期検証を始めました。台車を押すなどの基本動作が、人のいる環境で安全にできるかを確かめる取り組みです。</p>
+        <p class="starter">オフィスでロボットが台車を押す光景、少し未来感がありますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161527.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>穏やか</span><span>PC Watch</span></div>
+        <h2>【やじうまPC Watch】カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機</h2>
+        <p>カセットに自分の声を吹き込む、あの懐かしい遊びが雑誌の付録で楽しめる。小学館が12月3日に発売した少女まんが誌「ちゃお 1月号」の付録は、カセット式の録音機「ポッピングハート♡レコーダー」だ。価格は820円で、地域によって発売日が異なる場合がある。なお、付録は紙版のみで、電子版には付かない。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>米政府、耐量子暗号への早期移行を呼びかけ テック企業8社が政府方針を支持</h2>
+        <p>米国政府は、現在利用されている暗号技術の安全性に影響する新たな発見などから、官民で暗号技術などデジタルインフラの更新を急ぐ必要があると発表した。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161644.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>穏やか</span><span>ITmedia NEWS</span></div>
+        <h2>国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負</h2>
+        <p>11月9日、楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立し、総務省が1480億円を補助する衛星ダイレクト通信サービス整備事業「J-LEO」の衛星網構築に向けた活動を開始した。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/01/2000003451/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>ローソン、帯広の小学校跡地に新店舗 店内に飲食可のコミュニティスペース</h2>
+        <p>ローソンが、北海道帯広市の小学校跡地に新店舗をオープンします。通常店舗より広く、店内に飲食できるコミュニティスペースを設けるのが特徴です。</p>
+        <p class="starter">コンビニにちょっとした居場所があると、街の使い方も変わりそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161715.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>TimeTreeに「リワード」機能 ゲームやレシート投稿でどんぐり獲得</h2>
+        <p>TimeTreeで、ゲームやレシート投稿などでポイントを貯められる新機能が始まります。貯めたポイントはデジタルギフトなどに交換でき、日常のちょっとした参加が楽しみになります。</p>
+        <p class="starter">カレンダーアプリでポイントが貯まると、つい開く回数が増えそうですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161710.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>原宿に“チープカシオ”が200本の直営店 自由に試着可能</h2>
+        <p>カシオ計算機が、原宿に直営店をオープンします。店内では“チープカシオ”を含む多くの腕時計を自由に試着でき、気軽に見比べられるのが魅力です。</p>
+        <p class="starter">原宿で腕時計を気軽に試せるお店、散歩ついでに寄りたくなります。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161737.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>トンボ、さらさら触感「FUMI」にボールペン 海水由来のボディ</h2>
+        <p>トンボ鉛筆が、さらりとした触感の油性ボールペンを発売します。海水ミネラル由来の素材を使ったボディで、手になじむ質感を楽しめるのが特徴です。</p>
+        <p class="starter">文房具は、書き心地だけでなく持ったときの感触でも気分が変わりますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2160601.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
