@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の話題まとめ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月5日</p>
+    <h1>朝の話題まとめ</h1>
+    <p class="intro">今日は、AIの新着を中心に、暮らしや季節の話題もまじえて14本に絞りました。重すぎないニュースを選んでいるので、朝の雑談のきっかけにどうぞ。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開</h2>
+        <p>OpenBMBが、スマホやPC上のエージェント向けモデル「MiniCPM5-15B-A2.5B」をオープンウェイトで公開しました。総パラメータ数は控えめながら、Qwen3.6-35B-A3Bをおおむね上回るとする点が注目されています。</p>
+        <p class="starter">軽量でも強いモデルが増えると、手元の端末でできることが広がりそうですね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2161978.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも</h2>
+        <p>YouTubeが、完全AI生成楽曲を音楽サブスクの収益分配対象から除外する取り組みを進めると発表しました。歌声のAI模倣を検出するツールも提供し、人間のアーティスト保護を意識した動きになっています。</p>
+        <p class="starter">音楽とAIの線引きが、少しずつ実務のルールとして固まってきていますね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/05/2000003748/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>Meta、ラベルのないAIコンテンツをおすすめ非表示に</h2>
+        <p>MetaがInstagramとFacebookで、AI生成だと示すラベルのないリアルなAI生成コンテンツをおすすめ表示の対象外にする取り組みを始めました。場合によっては、そうした投稿を多く行うユーザーのプロフィールも対象外になるとしています。</p>
+        <p class="starter">SNSでも、AIっぽさの見分け方がだんだん大事になってきましたね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2161981.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>便利</span><span>PC Watch</span></div>
+        <h2>【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch</h2>
+        <p>ミニPCとネットワークカメラを組み合わせて、AIで人やクルマを検知する監視カメラの作り方を紹介する記事です。市販の高機能カメラに頼らず、手元の機材で仕組みを組める点がポイントになっています。</p>
+        <p class="starter">既製品を買うだけでなく、自分で組み合わせて使うAI活用も面白いですね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>NVIDIA RTX Spark搭載のミニPCがMSIから登場</h2>
+        <p>MSIが、NVIDIA RTX Sparkを搭載したミニPCを発表しました。小型筐体でもAI用途を意識した構成で、デスク上に置きやすい製品として登場しています。</p>
+        <p class="starter">小型PCでもAI向けの選択肢が増えると、置き場所の自由度も上がりそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2162041.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>穏やか</span><span>PC Watch</span></div>
+        <h2>8型の「GPD WIN Mini Ultra」、日本では来年2月発売</h2>
+        <p>性能も画面もインターフェイスも大きく進化した「GPD WIN Mini」が、いよいよ日本にも上陸する。天空は12月4日、GPD製のクラムシェル型ポータブルゲーミングPC「GPD WIN Mini Ultra」を2月5日に発売すると発表した。価格は、32GBメモリと1TB SSD搭載モデルで31万8,000円。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2162061.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>アイリスの掃除機はマスクの技術を応用。ゴミがたまっても吸引力96%維持</h2>
+        <p>アイリスオーヤマが、ゴミがたまっても吸引力を96％維持するとするスティッククリーナーを発売します。マスクの技術を応用したという点が特徴で、日常使いの実用性を前面に出した製品です。</p>
+        <p class="starter">掃除機は、毎日の小さなストレスを減らしてくれる家電の代表格ですね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2160325.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>AQUA、工事不要で置きやすい食洗機 幅30cm</h2>
+        <p>AQUAが、狭いキッチンにも置きやすい幅30cmの食器洗い乾燥機を発売します。工事不要で導入しやすく、共働き世帯や少人数世帯にも使いやすい設計です。</p>
+        <p class="starter">置き場所のハードルが下がると、食洗機もぐっと身近になりますね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2161174.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>G-SHOCK、フラミンゴとアシカのダーウィン財団コラボモデル</h2>
+        <p>カシオが、ダーウィン財団とのコラボによるG-SHOCKの新モデル2機種を発売します。フラミンゴとアシカをモチーフにしたデザインで、自然や生き物をテーマにした遊び心のある企画です。</p>
+        <p class="starter">時計のコラボモデルは、デザインの元ネタを知るだけでも楽しいですよね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2160973.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>季節</span><span>Impress Watch</span></div>
+        <h2>楽天市場・楽天トラベル「スーパーSALE」開始 ヒーター半額・宿泊35%オフ</h2>
+        <p>楽天市場と楽天トラベルで、年末向けのスーパーSALEが始まりました。家電や宿泊など幅広い商品・サービスが対象で、冬支度や旅行の予定を立てるきっかけになりそうです。</p>
+        <p class="starter">年末前のセールは、欲しかったものを見直すいいタイミングですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162044.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>博多駅筑紫口に新たなシンボル・12階建オフィスビルと広場・歩行者空間</h2>
+        <p>JR九州が、博多駅筑紫口エリアに地上12階のオフィスビルを開発すると発表しました。広場や歩行者空間も整備する計画で、駅前の景観や回遊性の向上が期待されます。</p>
+        <p class="starter">駅前が変わる話は、街の未来を想像しやすくてワクワクしますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162015.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>高速道路のETC深夜割引、27年2月4日から見直し 「時間内に走った分」だけ3割引に</h2>
+        <p>NEXCO各社が、ETC深夜割引の制度を2027年2月から見直すと発表しました。時間内に走った分だけが割引対象になる仕組みで、利用のしかたが少し変わりそうです。</p>
+        <p class="starter">高速道路の割引ルールは、知っておくとお出かけの計画が立てやすいですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162149.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>科学</span><span>Impress Watch</span></div>
+        <h2>【鈴木淳也のPay Attention】JR6社の「長距離QRコード切符」はどう実現されるのか 不正利用も対策</h2>
+        <p>JR6社が、将来的に磁気切符をQRコード切符へ置き換える方針を示した背景を解説する記事です。不正利用対策も含め、切符の仕組みがどう変わるのかを整理しています。</p>
+        <p class="starter">切符のデジタル化は、普段の移動の体験をじわっと変えそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/series/suzukij/2161215.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>【いつモノコト】バッファローのコンセント一体型Qi2充電器が出張用に最高だった</h2>
+        <p>コンセント一体型で持ち運びやすいQi2充電器の使い勝手を紹介しています。iPhoneなどを磁気位置合わせで充電でき、出張や外出先での充電環境をすっきり整えやすいのが魅力です。</p>
+        <p class="starter">荷物を減らしたい人には、こういう一体型アクセサリが頼もしいですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/series/itsmo/2161268.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
