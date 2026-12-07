@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の雑談ニュース 14本</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月7日</p>
+    <h1>朝の雑談ニュース 14本</h1>
+    <p class="intro">今朝は、AIの新しい動きと、暮らしに役立つ話題を中心にまとめました。重すぎない範囲で、仕事の話のきっかけにも使いやすい内容を選んでいます。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>Impress Watch</span></div>
+        <h2>【西田宗千佳のイマトミライ】AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル</h2>
+        <p>AWSの年次開発者会議「re:Invent 2026」を取材し、AIエージェント時代でもクラウド基盤の重要性が続くという見方を紹介しています。CPU、セキュリティ、オープンモデルといった論点が並び、生成AIを支える土台の話として読めます。</p>
+        <p class="starter">AIの話題って、モデルそのものより“土台のクラウド”が大事になってきていますよね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/series/nishida/2162317.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル</h2>
+        <p>国立情報学研究所のLLM研究開発センターが、LLM-jp-4.1 Thinkingシリーズ向けの投機的デコーディング用ドラフトモデル3種を公開しました。生成速度の向上が見込める内容で、国産LLMの実用面を押し上げる動きとして注目できます。</p>
+        <p class="starter">“国産LLMが速くなる”って、使う側にはかなりうれしい進化ですよね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2162361.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>AI</span><span>PC Watch</span></div>
+        <h2>【Hothotレビュー】約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測</h2>
+        <p>M5 Ultra搭載Mac StudioのローカルAI性能を実測したレビューです。高性能なPCでAIを手元で動かす流れが、どこまで現実的かを見せる内容になっています。</p>
+        <p class="starter">クラウドだけでなく、手元のMacでAIを動かす選択肢も広がってきました。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>【笠原一輝のユビキタス情報局】AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体</h2>
+        <p>AWSの新しいAI向け半導体「Trainium3SR」と「Trainium4」を解説する記事です。GPU以外の選択肢がどう広がるのか、AI計算基盤の競争という観点で読めます。</p>
+        <p class="starter">AIチップの競争って、見えないところでかなり熱いですよね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請</h2>
+        <p>英MI6長官が、AIの再帰的自己改善が近いとして、開発企業に第三者評価や防御側への優先提供、人間の監督維持を求めました。やや重めのテーマですが、AIの安全性や運用の考え方を知る材料になります。</p>
+        <p class="starter">AIの性能向上と安全対策をどう両立するか、今後ますます話題になりそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/06/2000003754/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>便利</span><span>ITmedia NEWS</span></div>
+        <h2>スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に</h2>
+        <p>メルカリのWeb版に、スマートフォンのマイナンバーカードを使う本人確認の仕組み「Digital Credentials API」が導入されました。パスキーの乗っ取り対策にもつながるとして、デジタル本人確認の実用化が進んでいます。</p>
+        <p class="starter">本人確認がスマホ中心になると、手続きの手間も少し減りそうですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003727/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>タイマー付き電源タップ 設定時間に自動オンオフ</h2>
+        <p>差込口ごとにON/OFFタイマーを設定できる電源タップが登場しました。家電の使いすぎ防止や、就寝時の切り忘れ対策に役立ちそうです。</p>
+        <p class="starter">電源まわりの小さな工夫って、毎日の快適さにけっこう効きますよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2161225.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>季節</span><span>家電 Watch</span></div>
+        <h2>ニトリ、手持ちの化粧水ミスト化する家電 コードレスで持ち運べる</h2>
+        <p>手持ちの化粧水を微細なミストにして使える、コードレスのフェイスミストが紹介されています。持ち運びしやすく、乾燥が気になる季節のケアに使いやすそうです。</p>
+        <p class="starter">乾燥しやすい時期は、こういう“ちょい便利家電”が気になります。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2161874.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>科学</span><span>家電 Watch</span></div>
+        <h2>ソニー、セキュリティカメラ用4Kセンサー 暗所でも高画質</h2>
+        <p>ソニーが、セキュリティカメラ向けの4K CMOSイメージセンサーの量産出荷を始めました。暗所でも高画質を目指す技術で、見守りや店舗向けの映像品質向上に関わる話題です。</p>
+        <p class="starter">カメラの性能って、夜間の見え方で差が出やすいですよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2161578.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>コクヨ、A4収納・多彩なポケットのバッグインバッグ「BIZRACK ライト」</h2>
+        <p>A4書類や冊子を入れやすいバッグインバッグが登場しました。ポケットが多く、通勤や持ち歩きの整理に使いやすいアイテムです。</p>
+        <p class="starter">バッグの中が整うと、朝の支度もちょっと楽になります。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162177.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>穏やか</span><span>家電 Watch</span></div>
+        <h2>安いだけじゃないドンキ、安全なUSBケーブルやバッテリー。汚れに強い白Tも</h2>
+        <p>ドン・キホーテの実用寄りの商品を紹介する記事です。価格だけでなく、日常で使いやすい安全性や機能性に目を向けた内容になっています。</p>
+        <p class="starter">“安いだけじゃない”商品って、つい試したくなりますよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column/iikoto/2162171.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>文化</span><span>家電 Watch</span></div>
+        <h2>【家電ミニレビュー】挽いたコーヒー粉が張り付かない! グラインダーの静電気除去機能に感動した</h2>
+        <p>コーヒー豆を挽くときの静電気対策に注目したレビューです。毎日のコーヒー時間を少し快適にする、地味だけどうれしい工夫が紹介されています。</p>
+        <p class="starter">コーヒーまわりの小さなストレスが減ると、朝の気分も上がります。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column_review/kdnreview/2159513.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>文化</span><span>PC Watch</span></div>
+        <h2>「iPhone Duo」って電子書籍にどうよ？発売から約1カ月の状況をチェックしてみた</h2>
+        <p>折りたたみ端末「iPhone Duo」で電子書籍を読む使い勝手を、発売から約1カ月の視点で見直しています。読書端末としての相性を考える話題で、ガジェット好きの雑談に向いています。</p>
+        <p class="starter">折りたたみ端末って、読書用途だと意外な良さがありそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/column/ebook/2162120.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される</h2>
+        <p>漏えいしたのは、2021年2月18日?26年11月30日にDAISO店舗で商品の別注を申し込んだ顧客のうち26万6080件分の氏名、電話番号、メールアドレス（任意で登録した一部の客のみ）と、注文した商品名・数量・受取店舗名。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/07/2000003752/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
