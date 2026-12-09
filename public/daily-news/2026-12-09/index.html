@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の話題まとめ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月9日</p>
+    <h1>朝の話題まとめ</h1>
+    <p class="intro">きょうの朝雑談に使いやすい話題を、AIニュースを中心に14本選びました。重くなりすぎない範囲で、仕事・暮らし・文化の話題をバランスよく入れています。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析</h2>
+        <p>米ハーバード大学に所属する研究者らが、生成AIの導入がソフトウェア開発の生産性や雇用にどう影響するかを分析した研究を発表しました。AIがコードレビューをどこまで担えるかが、今後の開発現場を左右する論点として挙がっています。</p>
+        <p class="starter">AIがコードレビューまで担うようになったら、エンジニアの仕事はどう変わると思いますか。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/09/2000003718/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発</h2>
+        <p>スマートバンクが、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めました。AIに買い物を任せるときの使い方や、意図しない購入への備えが話題になっています。</p>
+        <p class="starter">AIに支払いまで任せるなら、どこまでなら安心して使えそうですか。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003827/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>AI</span><span>PC Watch</span></div>
+        <h2>HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表</h2>
+        <p>WDは12月9日、HDDの記録方式をCMR(従来型磁気記録)とUltraSMR(独自のシングル磁気記録)の間で切り替えられるドライブ技術「TrackFlex」を発表した。クラウドおよびAIインフラ事業者向けに、TrackFlex対応ドライブのサンプル出荷を12月下旬に開始し、2027年半ばに量産出荷する。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2162999.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」</h2>
+        <p>The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避して全文出力する事例もあったと主張。損害賠償やモデルの破棄を求めている。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003846/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請</h2>
+        <p>Microsoftは、AIの安全性に関する白書「AI Safety Can&#39;t Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/09/2000003848/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応</h2>
+        <p>Googleが画像生成モデル「Nano Banana 3」の提供を始めました。画像内の一部だけを編集したり、透過背景を作ったりしやすくなり、制作の自由度が上がっています。</p>
+        <p class="starter">画像の“ここだけ直したい”が簡単になると、使い方がかなり広がりそうですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163081.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>AI</span><span>PC Watch</span></div>
+        <h2>社外秘のデータをローカルAIで活用してみたら、想像以上に実用的だった ～GIGABYTE「AI TOP 100 B850」で徹底検証[Sponsored]</h2>
+        <p>企業データの保護をうたうクラウドAIが登場しているものの、業種や業務内容によっては「そもそもインターネットに流せないデータを扱っている」ところも少なくない。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/topic/special/2159543.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>JR東、全席個室の夜行特急「ルナ・アズール」 品川～青森で4月16日から</h2>
+        <p>JR東日本は、全席個室の特急「ルナ・アズール」を2027年4月16日に運行開始する。初日は品川発青森行きの夜行便で、品川を20時48分に出発し、翌朝9時28分に青森に到着する。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162950.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>大阪にドーミーインの新ブランド1号店 天然温泉を手頃な価格で</h2>
+        <p>共立メンテナンスは、大阪市北区でドーミーインの新ブランド「ドーミーSTAY」の1号店「堂島川温泉 天神の湯 ドーミーSTAY梅田東」を2027年2月17日にプレオープンする。公式サイトで12月7日から宿泊予約を受け付けている。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163213.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>便利</span><span>ITmedia NEWS</span></div>
+        <h2>神戸市で「書かない窓口」今月から順次区役所で導入 待ち時間短縮に期待</h2>
+        <p>神戸市が区役所の手続きで「書かない窓口」の導入を進めています。市の検証では、住民票の異動などにかかる滞在時間が短くなったとされ、窓口業務の効率化が期待されています。</p>
+        <p class="starter">役所の手続きが短く済むなら、平日の予定も立てやすくなりそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/08/2000003812/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>明治の板チョコ、アルミ箔から紙へ 約5年かけ開発</h2>
+        <p>明治が、板チョコの包材をアルミ箔から紙主体に替えた記念商品を発表しました。100周年に合わせた取り組みで、長く親しまれてきた商品の見た目にも変化が出ています。</p>
+        <p class="starter">いつものお菓子の包みが変わると、ちょっと新鮮に感じますよね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163149.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>季節</span><span>Impress Watch</span></div>
+        <h2>「ご当地Suica」27年3月13日開始 モバイルSuicaが現地で切り替わる</h2>
+        <p>JR東日本が、群馬県・宮城県・長野県で「ご当地Suica」を順次始めると発表しました。県外から訪れる人も現地仕様に切り替えられるため、移動や観光で使いやすくなりそうです。</p>
+        <p class="starter">旅先で使いやすい交通系サービスが増えると、出かける楽しみも広がりますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2162926.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>インスタに「テレビ」アプリ 日本でスタート</h2>
+        <p>Instagramのテレビ専用アプリが日本を含む複数の国で提供開始されました。大画面で動画を楽しみやすくなり、家での視聴スタイルに新しい選択肢が増えています。</p>
+        <p class="starter">スマホのSNSがテレビで見やすくなると、使い方も少し変わりそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163158.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>科学</span><span>Impress Watch</span></div>
+        <h2>水星まで8年、「こんにちは」に85分? 日本の探査機「みお」の挑戦</h2>
+        <p>日欧共同の水星探査計画が、約8年をかけて水星周回軌道に到達しました。JAXAの探査機「みお」も独立運用を始める予定で、宇宙探査の積み重ねが感じられる話題です。</p>
+        <p class="starter">遠い宇宙の探査って、聞くだけでわくわくしますよね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/topic/2162844.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
