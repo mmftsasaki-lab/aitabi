@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の話題にしやすいニュース14本</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月11日</p>
+    <h1>朝の話題にしやすいニュース14本</h1>
+    <p class="intro">AIの新着が多めですが、生活や季節の話題も混ぜて、重くなりすぎない並びにしました。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に</h2>
+        <p>Googleが文字起こし特化型のAIモデル「Gemini Transcribe 1」と、リアルタイム用の「Gemini Transcribe Live 1」を発表しました。精度向上とAPI料金の引き下げをうたっており、開発者や企業向けに提供されます。一般向けにはGeminiアプリやYouTubeの自動字幕にも入る予定です。</p>
+        <p class="starter">YouTubeの字幕がさらに便利になると、動画の見方も少し変わりそうですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003953/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に</h2>
+        <p>Anthropicが常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃しました。日本を含む150以上の国と地域で、有料プラン向けに提供されます。承認頻度の削減や機能連携の強化も案内されています。</p>
+        <p class="starter">“常時稼働するAI”が身近になると、仕事の進め方も変わりそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術</h2>
+        <p>富士通が、AIエージェントのコンテキスト肥大化に対応する「ARC(Addressable Recall Compaction)」の実装をGitHubで公開しました。LLM圧縮ツール「Fujitsu One Compression」に同梱され、MITライセンスで利用できます。長時間動くAIのメモリ負荷を抑える狙いがあります。</p>
+        <p class="starter">“AIの記憶を整理する”という発想、なかなか面白いですね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2163913.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>AI</span><span>Impress Watch</span></div>
+        <h2>作品投稿が仕事につながるクリエイター向けサービス「Chiact」</h2>
+        <p>セルシスが、クリエイター・ファン・企業をつなぐ新サービス「Chiact」のオープンベータ版を開始しました。作品投稿をきっかけに仕事につながる仕組みをうたっており、クリエイターとファンの両方が無料で利用できます。正式版は2027年春ごろの予定です。</p>
+        <p class="starter">作品がそのまま次の仕事につながる仕組みは、創作の励みになりそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163763.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴</h2>
+        <p>TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当てた。</p>
+        <p class="starter">AIが身近な道具としてどう広がるか、話題にしやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003936/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>AI</span><span>ITmedia NEWS</span></div>
+        <h2>200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた</h2>
+        <p>NTTドコモビジネスでは、資料レビューや業務相談を担う「AI上司」が200人超に広がっています。上司の性格や仕事の流儀も反映しているのが特徴で、導入後の働き方の変化や限界が紹介されています。</p>
+        <p class="starter">“AI上司”がいる職場、ちょっと未来っぽいですよね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/10/2000003934/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>AI</span><span>PC Watch</span></div>
+        <h2>これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略</h2>
+        <p>HPが年次イベントで、新しいAgentic PC戦略やエッジデバイス戦略を発表しました。ノートPCを“24時間働き続ける同僚”のように位置づける構想で、ハイブリッドAIの活用を前面に出しています。新製品の発表もあわせて行われました。</p>
+        <p class="starter">ノートPCの役割が、作業道具から“相棒”に近づいてきていますね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2163994.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>穏やか</span><span>ITmedia NEWS</span></div>
+        <h2>Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編</h2>
+        <p>Spotifyは、従業員の約5％に当たる約400人の削減と経営体制の刷新を発表した。業績は好調ながら、長期戦略と日常業務の組織を分けて意思決定の迅速化を図る。オランダ拠点の閉鎖やドイツのエンジニアリング部門縮小も提案しており、一部地域では2027年にさらに約250人に影響が及ぶ可能性がある。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/10/2000003898/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>穏やか</span><span>NHKニュース</span></div>
+        <h2>北日本と東日本中心 9日も大気の状態が非常に不安定の見込み</h2>
+        <p>8日は北日本から西日本にかけての広い範囲で大気の状態が非常に不安定になり、「記録的短時間大雨」の気象防災速報があわせて7回発表されるなど局地的な大雨となりました。9日も大気の状態が非常に不安定になる見込みで、低い土地の浸水や急な川の増水などに十分注意が必要です。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>JR東日本、Suicaエリアの壁を撤廃 27年3月13日ひとつの「Suicaエリア」に</h2>
+        <p>JR東日本が、2027年3月13日に東日本のSuica利用可能エリアを1つに統合すると発表しました。これまでエリアをまたぐと必要だった手間が減り、定期券の利用範囲も広がります。日常の移動が少し便利になりそうです。</p>
+        <p class="starter">Suicaのエリアがつながると、通勤やお出かけがかなり楽になりそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164088.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>便利</span><span>Impress Watch</span></div>
+        <h2>東京湾アクアライン、混雑時間帯の割引廃止へ ピーク時は1960円</h2>
+        <p>東京湾アクアラインの時間帯別料金が見直され、2027年4月1日から料金体系が変わります。混雑時間帯は上がる一方、下がる時間帯も広がるため、移動の時間調整に役立ちそうです。社会実験は2028年3月31日まで続きます。</p>
+        <p class="starter">車で移動する人は、出発時間を少し工夫したくなりそうですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164170.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>「茶色い山手線」運行開始 12月15日から</h2>
+        <p>JR東日本が、明治ミルクチョコレート発売100周年とのコラボで「茶色い山手線」1編成を12月15日から運行します。山手線環状運転101周年を記念した企画で、期間限定の話題として楽しめます。運行は2027年1月31日までです。</p>
+        <p class="starter">“茶色い山手線”は、見かけたらちょっと得した気分になりそうです。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163972.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>多摩モノレール延伸区間の駅舎デザイン決定 東大和～武蔵村山～瑞穂町</h2>
+        <p>東京都が、多摩都市モノレール延伸区間の駅舎デザインを決定しました。東大和、武蔵村山、瑞穂町を結ぶ計画で、地域の交通の将来像が少しずつ形になっています。完成後の街の変化を想像しやすいニュースです。</p>
+        <p class="starter">駅のデザインが決まると、街の未来がぐっと具体的に見えてきますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164196.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>文化</span><span>ITmedia NEWS</span></div>
+        <h2>YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か</h2>
+        <p>YouTubeが米国で書籍関連コンテンツを集めた専用ページを開設しました。公式オーディオブックや書評、読書会動画などを探しやすくし、書籍販売リンクも備えています。読書まわりの楽しみ方が広がりそうです。</p>
+        <p class="starter">動画で本を探す時代、という感じでちょっと面白いですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003943/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
