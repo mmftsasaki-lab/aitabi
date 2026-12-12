@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝の話題 14本</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月12日</p>
+    <h1>朝の話題 14本</h1>
+    <p class="intro">今日は、暮らしに役立つ話題とテック系を中心に、朝の雑談で使いやすいニュースを14本にまとめました。AIは7本、そのうち2本は少し深めに話せる内容を選んでいます。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える</h2>
+        <p>OpenAIが最上位AIモデル「GPT-6.3 Astra」を発表しました。動画や音声を直接理解できるほか、1日以上自律稼働できる「Persistent mode」も加わっています。標準速度では同料金枠で前世代より約3倍使えるとしており、使い勝手の広がりが話題になりそうです。</p>
+        <p class="starter">動画や音声までそのまま扱えるAI、日常で使う場面が一気に増えそうですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/12/2000003979/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>Impress Watch</span></div>
+        <h2>ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査</h2>
+        <p>OpenAIが、ChatGPTとCodexの1回の応答に使う電力について調査結果を公表しました。中央値は0.33ワット時で、テレビ約15秒分に相当するとしています。AIの使い方を考えるときに、性能だけでなく消費電力にも目を向けるきっかけになりそうです。</p>
+        <p class="starter">AIの便利さだけでなく、電力の話も少しずつ身近になってきましたね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164275.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>生成AI深掘り</span><span>PC Watch</span></div>
+        <h2>頼む前に動くAIを3つ並べて試しました！ Claude Duet、dots、Museを動画で“ガチ比較”</h2>
+        <p>「頼む前に動く」タイプのAIを、Claude Duet、dots、Museの3つで比較した記事です。メールの確認や作業のきっかけづくりをAIが先回りして担う流れが見えてきます。単なるチャットではなく、日々の仕事の進め方を変える道具として注目されます。</p>
+        <p class="starter">“指示待ち”ではないAIって、仕事の相棒感が強くなりますね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2164257.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>AI</span><span>PC Watch</span></div>
+        <h2>Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸</h2>
+        <p>Cloudflareが、文章を生成せず判断だけを返す「Clef 2」を公開しました。Alibabaの新世代AIモデル「Qwen4」を採用し、難問ベンチマークで精度が大きく伸びたとしています。生成AIとは少し違う“判断専用”のAIとして、使いどころの広がりが感じられる話題です。</p>
+        <p class="starter">文章を作るAIだけでなく、判断だけを任せるAIも増えてきましたね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2164299.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>科学</span><span>Impress Watch</span></div>
+        <h2>JR西日本、3Dプリンタで駅ホーム建設へ 柱と基礎を一体化</h2>
+        <p>JR西日本など3社が、建設用3Dプリンターを使った駅ホームの建設に向けた検討を始めました。実現すれば世界初になる見込みで、柱と基礎を一体化する構想です。鉄道インフラの作り方が変わるかもしれない、技術寄りのニュースです。</p>
+        <p class="starter">駅のホームまで3Dプリンターで作る時代が来るかもしれないんですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163967.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>穏やか</span><span>Impress Watch</span></div>
+        <h2>EUが「デジタルユーロ」創設で合意 27年から試験</h2>
+        <p>EU理事会と欧州議会が、デジタルユーロ創設で政治的合意に達しました。現金のユーロについては店舗に受け入れを義務付ける方針も示されています。決済の選択肢がどう変わるか、今後の制度設計が注目されます。</p>
+        <p class="starter">現金とデジタル通貨、どちらも使いやすい形が理想かもしれませんね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164034.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>新東名・小山PA上りに富士スピードウェイへの新たな玄関口 28年春開業</h2>
+        <p>新東名の小山PA上り線側に、富士モータースポーツフォレストへの玄関口となる商業施設が整備されます。2028年春ごろの開業予定で、ドライブ途中の立ち寄り先としても楽しみな計画です。モータースポーツ好きには気になる新スポットになりそうです。</p>
+        <p class="starter">高速道路のPAが、観光の目的地みたいになるのは面白いですね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164162.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>名古屋パルコ南館、27年2月28日に営業終了</h2>
+        <p>名古屋パルコ南館が、2027年2月28日で営業を終えることになりました。28年の歴史に区切りがつきます。街の変化を感じさせるニュースとして、思い出話のきっかけにもなりそうです。</p>
+        <p class="starter">長く親しまれた場所が一区切りを迎えると、少し懐かしい気持ちになりますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2164114.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>文化</span><span>Impress Watch</span></div>
+        <h2>G-SHOCK新型グラビティマスター、パイロット仕様のナイロンベルト</h2>
+        <p>カシオが、G-SHOCK GRAVITYMASTERの新バリエーションモデルを発売しました。Bluetooth電波ソーラー対応で、パイロットウォッチらしい実用性とデザインが特徴です。腕時計好きなら、ベルトの雰囲気まで含めて話題にしやすい一本です。</p>
+        <p class="starter">G-SHOCKは新作が出るたびに、つい見たくなりますね。</p>
+        <a href="https://www.watch.impress.co.jp/docs/news/2163217.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>ダイソンの空気清浄ファン 3倍パワフルに</h2>
+        <p>ダイソンが新しい空気清浄ファンを発売します。従来よりパワフルさを高めたモデルで、空気清浄と送風を両立する製品です。冬場でも空気の循環を気にする人には、気になる家電ニュースです。</p>
+        <p class="starter">空気清浄機とファンが一体だと、置き場所の節約にもなりそうです。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163554.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>TOTO、携帯ウォシュレット 選べる4つの洗浄感</h2>
+        <p>TOTOが、外出先でも使える携帯用おしり洗浄器を発売します。洗浄感を4つから選べるのが特徴で、持ち歩きやすさも意識した製品です。旅行や出張が多い人には、実用面で気になるアイテムです。</p>
+        <p class="starter">外出先でも使えると、安心感がかなり違いそうですね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163927.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>穏やか</span><span>家電 Watch</span></div>
+        <h2>冷凍専用の弁当箱 ごはんとおかず丸ごと凍らせてレンチン</h2>
+        <p>冷凍したごはんとおかずをそのまま温められる専用ランチボックスが登場しました。作り置き派や忙しい日の昼食づくりに向いた、シンプルで使いやすい発想です。年末年始の食事準備の話題としても取り上げやすい製品です。</p>
+        <p class="starter">“冷凍してそのまま温める”ができると、お弁当作りがかなり楽になりますね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163108.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>文化</span><span>家電 Watch</span></div>
+        <h2>どうぶつの森のウカンムリクリップ まめきち&amp;つぶきち</h2>
+        <p>『どうぶつの森』のキャラクターを使った文具雑貨シリーズが発売されました。メモやポーチなど全18種類がそろい、全国の雑貨店やオンラインで扱われます。ゲーム好きにはもちろん、ちょっとしたプレゼント話にも使いやすいニュースです。</p>
+        <p class="starter">どうぶつの森の文具は、見ているだけで少し和みますね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163573.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>14</span><span>季節</span><span>家電 Watch</span></div>
+        <h2>ミストが1.5m飛んで広がる超音波加湿器</h2>
+        <p>ミストが高く広がる超音波加湿器が発売されました。冬の乾燥対策として、部屋全体にうるおいを届けやすい設計が特徴です。季節家電として、朝の会話にも入れやすい一品です。</p>
+        <p class="starter">乾燥が気になる季節なので、加湿器の新製品はありがたいですね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163145.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
