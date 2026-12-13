@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朝のニュースまとめ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f4ef;
+      --paper: #fffdf8;
+      --ink: #26312f;
+      --muted: #68736f;
+      --line: #ded6ca;
+      --accent: #2f6f73;
+      --warm: #b99a5b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    header, main, footer {
+      width: min(100% - 32px, 920px);
+      margin: 0 auto;
+    }
+    header {
+      padding: 44px 0 22px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .news-list {
+      display: grid;
+      gap: 14px;
+      padding: 8px 0 36px;
+    }
+    .news-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 10px 28px rgba(58, 47, 42, 0.06);
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta span {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 9px;
+      background: #fbf8f2;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    .starter {
+      color: #4f625d;
+      border-left: 3px solid var(--warm);
+      padding-left: 12px;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      padding: 0 0 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">2026年12月13日</p>
+    <h1>朝のニュースまとめ</h1>
+    <p class="intro">今朝は、AIの研究開発をめぐる動きと、暮らしに近い話題を中心にまとめました。重すぎない範囲で、仕事や日常の会話に使いやすいものを選んでいます。</p>
+  </header>
+  <main class="news-list">
+    <article class="news-card">
+        <div class="meta"><span>1</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開</h2>
+        <p>Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表しました。同日に、AIが後継AIを作る「再帰的自己改善」に関する分析も公開されています。AIの進化速度をどう見積もるか、という少し踏み込んだ論点が注目されています。</p>
+        <p class="starter">AIがAIを作る時代って、どこまで現実味があると思いますか？</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/13/2000003981/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>2</span><span>生成AI深掘り</span><span>ITmedia NEWS</span></div>
+        <h2>NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効</h2>
+        <p>NVIDIAは、ジェンスン・フアンCEOの基本給を年1ドルに引き下げると明らかにしました。あわせて、2028会計年度末まで現金インセンティブや新規の株式報酬は付与しない方針です。AI向け半導体の中心企業として、経営陣の報酬設計にも注目が集まっています。</p>
+        <p class="starter">AIブームの中心企業は、経営の見せ方まで独特ですよね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/10/2000003891/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>3</span><span>穏やか</span><span>家電 Watch</span></div>
+        <h2>BLUETTI、卒FITの自家消費も見据えた大容量ポータブル電源</h2>
+        <p>BLUETTI JAPANは、ポータブル電源「Apex」シリーズの進化モデル「Apex 300 V2」を12月10日に国内初公開する。価格は399,680円。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163243.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>4</span><span>穏やか</span><span>家電 Watch</span></div>
+        <h2>【e-bike試乗レビュー】封鎖されたレインボーブリッジをe-bikeで駆け抜けてきた!</h2>
+        <p>2026年11月23日にレインボーライド2026に参加してきた! 東京都が推進する自転車イベント・プロジェクト事業「GRAND CYCLE TOKYO」のライドイベントで、2022年から毎年開催されている。レインボーブリッジや海の森トンネル、東京ゲートブリッジが封鎖されて、自転車で走ることができる、なんとも贅沢で豪華なイベントである。</p>
+        <p class="starter">この話題、日常でどう使われそうか話しやすそうです。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column_review/ebike-drive/2163233.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>5</span><span>便利</span><span>PC Watch</span></div>
+        <h2>白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から</h2>
+        <p>パソコン工房が、白い筐体の15.6型ゲーミングノートPCを発売しました。価格は14万9,800円からで、授業用や普段使いにもなじみやすい見た目です。ゲーム用途だけでなく、持ち歩きやすさやデザイン性を重視する人にも話しやすい製品です。</p>
+        <p class="starter">白いゲーミングノートって、机の上の印象がかなり変わりそうです。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/2164005.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>6</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>エレコム、発火リスク抑えたモバイルバッテリー 次世代リチウムイオン</h2>
+        <p>エレコムが、発火リスクを抑えた次世代リチウムイオン電池採用のモバイルバッテリーを法人向けに発売します。容量は5,000mAhで、持ち運びやすさと安全性を意識した製品です。外出先での充電需要が高い時期に、実用面で気になるニュースです。</p>
+        <p class="starter">モバイルバッテリーは、容量より安全性を重視する人も増えていますよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/news/2163529.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>7</span><span>便利</span><span>ITmedia NEWS</span></div>
+        <h2>JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯</h2>
+        <p>JALが、機内に持ち込めるモバイルバッテリーの容量上限を2027年1月1日搭乗分から100Wh以下に引き下げると発表しました。年をまたぐ旅行では往路と復路で条件が変わるため、事前確認が必要です。年末年始の移動前に知っておくと役立つ内容です。</p>
+        <p class="starter">旅行前に、手荷物のルールを見直すきっかけになりそうです。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003968/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>8</span><span>穏やか</span><span>ITmedia NEWS</span></div>
+        <h2>Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る</h2>
+        <p>Luupが、飲酒運転防止を呼びかけるラッピングを施した電動キックボードを渋谷で展開します。年末にかけた安全啓発の取り組みで、夜間は光る仕様もあるとのことです。街で見かけたら、ちょっと話題にしやすい取り組みです。</p>
+        <p class="starter">年末は移動が増えるので、こうした注意喚起は目に入りやすいですね。</p>
+        <a href="https://www.itmedia.co.jp/news/article/2612/10/2000003927/" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>9</span><span>便利</span><span>PC Watch</span></div>
+        <h2>【やじうまミニレビュー】「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた</h2>
+        <p>小型ラベルプリンタを使って、ケーブル整理がしやすくなったというレビューです。価格も手頃で、家や仕事場の“どれがどれだっけ”を減らすのに役立ちそうです。年末の片づけの話題としても使いやすい内容です。</p>
+        <p class="starter">ケーブル整理って、始めると意外と達成感がありますよね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>10</span><span>生活</span><span>家電 Watch</span></div>
+        <h2>無印のグリルプレートが万能! レンジで焼き魚も野菜炒めも酒蒸しも【ミニレビュー】</h2>
+        <p>電子レンジで焼き目をつけたり、野菜炒めや酒蒸しを作ったりできるグリルプレートのレビューです。手軽さと仕上がりのバランスが取りやすく、日々の料理を少し楽にしてくれそうです。忙しい朝や平日のごはん作りの話題にも向いています。</p>
+        <p class="starter">“レンジでここまでできるの？”という驚きがある道具ですね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column_review/yajreview/2162718.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>11</span><span>文化</span><span>家電 Watch</span></div>
+        <h2>とうとうマイ土鍋を作ってしまった。炊きたてごはんが美味しすぎる!</h2>
+        <p>土鍋でごはんを炊く楽しさを綴った記事です。炊飯器とは違う味わいや手間の楽しみがあり、食べる時間そのものを少し豊かにしてくれそうです。ごはん好きなら、思わず話したくなる内容です。</p>
+        <p class="starter">土鍋ごはんって、手間も含めておいしさの一部ですよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column/puko/2163725.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>12</span><span>便利</span><span>家電 Watch</span></div>
+        <h2>カロス最新GPSウォッチ「ペース 4 プロ」軽さと高級感両立したレースの本命!</h2>
+        <p>軽量で高輝度ディスプレイを備えたGPSウォッチのレビューです。スポーツ用途だけでなく、見た目の高級感も意識した作りが紹介されています。ランニングや健康管理の話題として、気軽に読める製品ニュースです。</p>
+        <p class="starter">時計は軽さ重視か、見た目重視かで選び方が分かれますよね。</p>
+        <a href="https://kaden.watch.impress.co.jp/docs/column/runner/2156739.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+<article class="news-card">
+        <div class="meta"><span>13</span><span>便利</span><span>PC Watch</span></div>
+        <h2>【本日みつけたお買い得品】レノボの15.3型ノートPCが3万円引き！Amazonでオトク</h2>
+        <p>レノボの15.3型ノートPCが、Amazonで直近価格から3万円引きで販売されています。普段使いしやすい価格帯のノートPCとして、買い替えを考えている人には見逃しにくい内容です。年末のセール情報として、軽く話題にしやすいニュースです。</p>
+        <p class="starter">ノートPCの買い替えは、セールのタイミングが悩みどころですね。</p>
+        <a href="https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html" target="_blank" rel="noopener noreferrer">出典を読む</a>
+      </article>
+  </main>
+  <footer>
+    <p>公開RSSをもとに、朝の雑談向けに自動生成しています。詳細は各出典で確認してください。</p>
+  </footer>
+</body>
+</html>
